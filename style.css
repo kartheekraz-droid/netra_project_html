@@ -1,140 +1,282 @@
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+box-sizing: border-box;
+margin: 0;
+padding: 0;
 }
-html {
-    scroll-behavior: smooth; 
+html{
+    scroll-behavior: smooth;
 }
-body {
-    font-family: Arial, sans-serif;
-    background-color: #08111f;
+body{
+    background: #08111f;
     color: #edf4ff;
+    font-family: arial,sans-serif;
     min-height: 100vh;
 }
-.topbar {
+button, input, select {
+    font-family: inherit;
+}
+button {
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+ 
+/* Changes button colour when the mouse moves over it */
+button:hover {
+    background: #1765c3;
+}
+
+
+.topbar{
     min-height: 82px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    background-color: #111f34;
+    border-bottom: 1px solid #2a3d59;
     gap: 20px;
     padding: 15px 4%;
-    align-items: center;
-    background-color:#111f34;
-    padding: 10px 20px;
-    border-bottom: 1px solid #2a3d59;
+    margin: auto;
+
 }
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+.brand{
+display: flex;
+align-items: center;
+gap: 12px;
 }
-.brand-logo {
+.brand-logo{
     background-color: #287ee8;
-    padding:12px 16px;
-    border-radius:10px ;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
     font-weight: bold;
-    font-size: 24px;
-}
-.brand h1 {
-    color:#54a5ff;
-    letter-spacing: 3px;
    
 }
-.brand p {
-    color:#91a8c5;
+.brand h1{
+    color: #54a5ff;
+    letter-spacing: 3px;
+
+}
+.brand p{
+    display: flow-root;
+color: #54a5ff;
     font-size: 9px;
 }
-nav {
-    display: flex;
-    gap: 20px;
-    align-items: center;
-}
-nav a {
-    color: #aebed3;
-    text-decoration: none;
-    font-size: 13px;
-    
-}
-nav a:hover {
-    color: #54a5ff;
-}
-.header-right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color:#39d6a0;
-    font-size: 11px;
-}
 .online-dot {
-    width: 9px;
-    height: 9px;
+    width: 7px;
+    height: 7px;
     background-color: #39d6a0;
     border-radius: 50%;
+    display: inline-block;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: #aebed3;
+text-decoration: none;
+font-size: 13px;
+
+}
+nav a:hover{
+    color: #54a5ff;
+}
+.header-right{
+display: flex;
+align-content: center;
+gap: 7px;
+color: #39d6a0;
+font-size: 11px;
+
+}
+.online-dot{
+    height: 9px;
+    width: 9px;
+color: #39d6a0;
+border-radius: 50%;
 }
 #clock{
-    font-family: monospace;
+    color: white;
     margin-left: 10px;
-    color:rgb(244, 241, 241);
-}
-#dispact-open{
-background: #287ee8;
-color:white;
-padding:12px 20px;
-border-radius: 8px;
-font-weight: bold;
-cursor: pointer;
-border: none;
-}
-#dispact-open:hover {
-    background: #1765c3;
+    font-family: monospace;
+
 }
 .page {
     padding: 35px 5%;
 }
-.page p{
+ 
+/* Common paragraph colour inside the main page */
+.page p {
     color: #91a8c5;
 }
-.kpi-grid{
+.kpi-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);  
-    gap: 20px;
-    margin-bottom: 30px;  
-
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
 }
-.kpi-card, .panel{
- background-color: #14243a;
- border: 1px solid #2a4262;
- border-radius: 12px;
-
+ 
+/* Common card and panel background */
+.kpi-card, .panel {
+    background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
 }
+ 
+/* KPI card spacing and animation */
 .kpi-card {
     padding: 22px;
-transition: 0.2s;
+    transition: 0.2s;
 }
 .kpi-card:hover {
     border-color: #438cff;
-  transform:translate(-3px);
+    transform: translateY(-3px);
 }
-.kpi-card span{
-    color:#91a8c5;
+ 
+/* KPI card heading labels */
+.kpi-card span {
+    color: #91a8c5;
     font-size: 10px;
     letter-spacing: 1px;
     font-weight: bold;
 }
-.kpi-card h2{
-    color:#54a5ff;
-    font-size: 24px;
-    margin-top: 10px;
+ 
+/* KPI numerical values */
+.kpi-card h2 {
+    color: #54a5ff;
+    font-size: 29px;
+    margin: 14px 0 8px;
 }
-.kpi-card p{
-    color:#91a8c5;
+ 
+/* KPI descriptions */
+.kpi-card p {
+    color: #91a8c5;
     font-size: 12px;
-    margin-top: 10px;
 }
+
+
 .section-heading {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 20px;
+}
+ 
+/* Section title */
+.section-heading h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+.section-heading p {
+    color: #91a8c5;
+}
+ 
+/* Live monitoring indicator */
+.live-tag {
+    color: #39d6a0;
+    background: #12382f;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+.panel {
+    padding: 22px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+ 
+/* Panel heading arrangement */
+.panel-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+ 
+/* Panel titles */
+.panel-title h2, .panel h2 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+ 
+/* Panel descriptions */
+.panel-title p {
+    color: #91a8c5;
+    font-size: 12px;
+}
+#rover-search, .metric-heading select {
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+}
+ 
+/* Allows the table to scroll horizontally on smaller screens */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+ 
+/* Rover table layout */
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+ 
+/* Table cell spacing and borders */
+th, td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #2a4262;
+    text-align: left;
+    font-size: 12px;
+}
+ 
+/* Table column headings */
+th {
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+ 
+/* Table data */
+td {
+    color: #dce8f8;
+}
+ 
+/* Makes rover rows clickable */
+tbody tr {
+    cursor: pointer;
+}
+ 
+/* Highlights a row when hovered */
+tbody tr:hover {
+    background: #1b304b;
+}
+ 
+/* Highlights the currently selected rover */
+tbody tr.selected-row {
+    background: #254568;
+    outline: 1px solid #438cff;
+}
+ 
+/* Shows rover status in green */
+tbody td:nth-child(3) {
+    color: #39d6a0;
+    font-weight: bold;
+}
+ 
+/* Information displayed below the table and chart */
+.table-note, .metric-note {
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 12px;
 }
