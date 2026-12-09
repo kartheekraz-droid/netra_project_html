@@ -22,3 +22,31 @@ const rovers = [
     { id: "R-06", zone: "Sports Arena", status: "Online", battery: 89,
       temperature: 31, sonar: 160, speed: 1.3, distance: 2.8 }
 ];
+
+// Builds one table row per rover inside the fleet table
+function renderFleetTable(list) {
+    const tbody = document.getElementById('fleet-body');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+
+    list.forEach(rover => {
+        const row = document.createElement('tr');
+        const cells = [
+            rover.id,
+            rover.zone,
+            rover.status,
+            rover.battery + '%',
+            rover.temperature + ' °C',
+            rover.sonar + ' cm',
+            rover.speed + ' m/s'
+        ];
+        cells.forEach(value => {
+            const td = document.createElement('td');
+            td.textContent = value;
+            row.appendChild(td);
+        });
+        tbody.appendChild(row);
+    });
+}
+
+renderFleetTable(rovers);
